@@ -1,0 +1,140 @@
+body{
+    padding: 0;
+    margin: 0;
+
+}
+
+.bungee-regular {
+              font-family: "Bungee", sans-serif;
+              font-weight: 400;
+              font-style: normal;
+
+}
+
+.material-symbols-outlined {
+                        font-variation-settings:
+                            'FILL' 0,
+                            'wght' 700,
+                            'GRAD' 10,
+                            'opsz' 48
+                        ;
+}
+
+.Nav_Container{ 
+           display:flex;
+           position:fixed;
+           top:0;
+           left:0;
+           width:100%;
+           z-index:100;
+        
+}
+
+.Nav_Container a:hover{
+ background-color: black;
+     
+}
+
+.Nav_Links{
+        display:flex;
+        margin-left:auto;   
+}
+
+.Nav_Links.Icon_size{
+                font-size:80px;
+}
+
+.Button_Style{
+            border:10px;
+            display:inline-block;
+            margin: 10px;
+            padding:20px 20px 20px 20px;
+            vertical-align:middle;
+            overflow:hidden;
+            color:white;
+            text-align:center;
+            text-decoration: none;
+            cursor:pointer;
+            white-space:nowrap;
+            width:auto;
+            
+            white-space:normal;
+            transition: background-color 0.2s, color 0.2s;
+            background: rgb(0 0 0 / 60%);
+            border-radius: 20px ;
+            border: 3px solid black;
+
+}
+
+  .Cart_container{
+     margin-top: 200px;
+ 
+     text-align: center;   
+  }
+
+ .Item_BOX {
+  width: 100%;
+  box-sizing: border-box;
+  border: 4px solid #ddd; 
+  padding: 10px 15px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+}
+
+
+.Item_Form {
+  display: flex;
+  flex-direction: row;
+  align-items: center;        
+  justify-content: space-between; 
+  width: 100%;
+  margin: 0;
+}
+
+
+.Info_Item_Conteiner {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+  }
+
+.Info_Item_Conteiner img {
+  height: 200px;
+  object-fit: cover;
+}
+
+
+.Overlay_Btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 50px;
+}
+
+.Button_Overlay {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.Nome_articolo,
+.Prezzo_articolo {
+  margin: 0;
+  white-space: nowrap; /* impedisce al testo di andare a capo */
+  font-size: 30px;
+
+}
+
+.Button_Style.bungee-regular{
+    font-size: 30px;
+}
+
+.Button_Style.material-symbols-outlined{
+    font-size: 30px;
+}
+
+

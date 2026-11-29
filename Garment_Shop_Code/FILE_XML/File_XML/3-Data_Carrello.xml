@@ -1,52 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE RECORD_ARTICOLO SYSTEM "http://localhost/php_program/GameOfHistory/XML%20_FILE/DTD_SCHEMA/ARTICOLO_STRUTTURA.dtd">
-
-
-
-<!-- da riempire || mettere la directory giusta  -->
-
+<!DOCTYPE Lista_Carrelli SYSTEM "http://localhost/php_program/GarmentShop/Garment_Shop_Code/FILE_XML/Struttura_DTD_Schema/3-Struttura_Carrello.dtd">
+<!--FILE xml finito si riempirà automaticamente con la creazione di nuovi utenti-->
 <Lista_Carrelli>
-  <Carrello Carrello_ID="..." Cliente_ID="" >
-  
-  <Articolo_ID>... </Articolo_ID>
-  <Articolo_ID>... </Articolo_ID>
-  <Articolo_ID>... </Articolo_ID>
-
+  <Carrello Carrello_ID="CART001" Cliente_ID="USER1">
+    <Articolo_ID>ART002</Articolo_ID>
+    <Articolo_ID>ART001</Articolo_ID>
+    <Articolo_ID>ART002</Articolo_ID>
+    <Articolo_ID>ART001</Articolo_ID>
+    <Articolo_ID>ART004</Articolo_ID>
+    <Articolo_ID>ART002</Articolo_ID>
+    <Articolo_ID>ART003</Articolo_ID>
   </Carrello>
-
-
-  <Carrello  Carrello_ID="..." Cliente_ID="">
-  
-  <Articolo_ID> </Articolo_ID>
-  <Articolo_ID> </Articolo_ID>
-  <Articolo_ID> </Articolo_ID>
-  <Articolo_ID> </Articolo_ID>
-  <Articolo_ID> </Articolo_ID>
-  <Articolo_ID> </Articolo_ID>
-
-  <Carrello>
-
-
- <Carrello  Carrello_ID="..." Cliente_ID="">
-
-<Articolo_ID> </Articolo_ID>
-<Articolo_ID> </Articolo_ID>
-<Articolo_ID> </Articolo_ID>
-<Articolo_ID> </Articolo_ID>
-
+  <Carrello Carrello_ID="CART002" Cliente_ID="USER2">
+    <Articolo_ID>ART0015</Articolo_ID>
+    <Articolo_ID>ART0014</Articolo_ID>
+    <Articolo_ID>ART0010</Articolo_ID>
+    <Articolo_ID>ART0011</Articolo_ID>
+    <Articolo_ID>ART0012</Articolo_ID>
+    <Articolo_ID>ART0013</Articolo_ID>
   </Carrello>
-
-
-  <Carrello  Carrello_ID="..." Cliente_ID="">
-
-  <Articolo_ID> </Articolo_ID>
-  <Articolo_ID> </Articolo_ID>
-  <Articolo_ID> </Articolo_ID>
-
+  <Carrello Carrello_ID="CART003" Cliente_ID="USER3">
+    <Articolo_ID>ART0014</Articolo_ID>
+    <Articolo_ID>ART0011</Articolo_ID>
+    <Articolo_ID>ART0017</Articolo_ID>
+    <Articolo_ID>ART0015</Articolo_ID>
   </Carrello>
-
-
-  <Carrello>
+  <Carrello Carrello_ID="CART004" Cliente_ID="USER4">
+    <Articolo_ID>ART0024</Articolo_ID>
+    <Articolo_ID>ART0022</Articolo_ID>
+    <Articolo_ID>ART0029</Articolo_ID>
   </Carrello>
-
 </Lista_Carrelli>

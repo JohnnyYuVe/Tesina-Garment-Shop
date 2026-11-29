@@ -7,8 +7,8 @@
 
 
   $percorso=dirname($_SERVER['PHP_SELF']);
-  $Path0="Location: ". $percorso ."/1-Homepage-php";
-  $Path1="Location: ". $percorso ."/1-Homepage-php";
+  $Path0="Location: ". $percorso ."/1-Homepage.php";
+  $Path1="Location: ". $percorso ."/1-Homepage.php";
 
   if (isset($_POST['T_USER']) ){
     
@@ -56,7 +56,10 @@
     
           <label for="T_PASS">Password:</label>
             <input class="Txt-box-style1 bungee-regular" type="Password" id="T_PASS" name="T_PASS" required><br><br>
-            <input class="Button-log bungee-regular" type="submit" value="sign-in"><br><br>
+            <input class="Button-log bungee-regular" type="submit" value="sign-in">
+            <Button class="Button-log bungee-regular" onclick="document.location='5-Registrazione.php'">Registrati</Button>
+
+            <br><br>
             
             <button class="Button-home material-symbols-outlined" onclick="document.location='1-Homepage.php'">home</button>
         </form>

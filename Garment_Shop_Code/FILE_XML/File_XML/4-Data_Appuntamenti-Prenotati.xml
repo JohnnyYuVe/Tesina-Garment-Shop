@@ -1,50 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE RECORD_ARTICOLO SYSTEM "http://localhost/php_program/GameOfHistory/XML%20_FILE/DTD_SCHEMA/ARTICOLO_STRUTTURA.dtd">
-
-
-
 <!-- da riempire || mettere la directory giusta  -->
-
 <Lista_prenotazioni>
- <appuntamenti Appuntamenti_ID="..." Cliente_ID="...">
-  <prenotato Data_ID="..."> </prenotato>
-  <prenotato Data_ID="..."> </prenotato>
-  <prenotato Data_ID="..."> </prenotato>
-</appuntamenti>
-
- <appuntamenti Appuntamenti_ID="..." Cliente_ID="...">
-  <prenotato Data_ID="..."> </prenotato>
-  <prenotato Data_ID="..."> </prenotato>
-  <prenotato Data_ID="..."> </prenotato>
-</appuntamenti>
-
-
- <appuntamenti Appuntamenti_ID="..." Cliente_ID="...">
-  <prenotato Data_ID="..."> </prenotato>
-  <prenotato Data_ID="..."> </prenotato>
-  <prenotato Data_ID="..."> </prenotato>
-  <prenotato Data_ID="..."> </prenotato>
-  <prenotato Data_ID="..."> </prenotato>
-  <prenotato Data_ID="..."> </prenotato>
-  <prenotato Data_ID="..."> </prenotato>
-  <prenotato Data_ID="..."> </prenotato>
-</appuntamenti>
-
-
- <appuntamenti Appuntamenti_ID="..." Cliente_ID="...">
-  <prenotato Data_ID="..."> </prenotato>
-  <prenotato Data_ID="..."> </prenotato>
-  <prenotato Data_ID="..."> </prenotato>
-</appuntamenti>
-
-
- <appuntamenti Appuntamenti_ID="..." Cliente_ID="...">
-  <prenotato Data_ID="..."> </prenotato>
-  <prenotato Data_ID="..."> </prenotato>
-</appuntamenti>
-
-
- <appuntamenti Appuntamenti_ID="..." Cliente_ID="...">
- </appuntamenti>
-
+  <appuntamenti Appuntamenti_ID="AP007" Cliente_ID="USER1">
+    <prenotato Data_ID="DT002" stato="confermato"> </prenotato>
+    <prenotato Data_ID="DT002" stato="in_attesa"> </prenotato>
+    <prenotato Data_ID="DT003" stato="in_attesa"> </prenotato>
+    <prenotato Data_ID="DT003" stato="in_attesa"> </prenotato>
+    <prenotato Data_ID="DT004" stato="in_attesa"> </prenotato>
+    <prenotato Data_ID="DT004" stato="in_attesa"> </prenotato>
+    <prenotato Data_ID="DT285" stato="in_attesa"> </prenotato>
+    <prenotato Data_ID="DT285" stato="in_attesa"> </prenotato>
+    <prenotato Data_ID="DT005" stato="in_attesa"> </prenotato>
+    <prenotato Data_ID="DT007" stato="in_attesa"> </prenotato>
+    <prenotato Data_ID="DT007" stato="in_attesa"> </prenotato>
+  </appuntamenti>
 </Lista_prenotazioni>

@@ -11,6 +11,7 @@ body {
                   display: grid;                
                   grid-template-columns: 1fr;
                   grid-template-rows: 90vh;
+                   
             /* questi due campi minimizzano lo spazio utilizzato dei box*/
                   justify-items:center ;
                   align-items:center ;          
@@ -20,6 +21,7 @@ body {
                          
                 
 }
+
 
 
 .Grid_item{
@@ -52,6 +54,23 @@ body {
             width:200px;
             height: 60px;
             text-align: center;   
+}
+
+.Button-Registrati{
+            padding:10px ;
+            border: 3px solid black ;
+            outline:none ;
+            color: black;
+            
+            cursor: ;
+            border-radius: 12px ;
+            width:200px;
+            height: 40px;
+            text-align: center;  
+}
+
+.Button-Registrati a{
+    font-size: 30px;
 }
 
 .Button-home{

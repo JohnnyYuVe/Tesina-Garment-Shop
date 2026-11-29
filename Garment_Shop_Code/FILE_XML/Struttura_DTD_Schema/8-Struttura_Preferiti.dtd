@@ -1,0 +1,11 @@
+<?xml versione="1.0" encoding="UTF-08"?>
+<!--FILE DTD finito-->
+<!ELEMENT Lista_Preferiti(Preferito*)>
+    <!ELEMENT  Preferito(Articolo_ID*)> 
+    <!ATTLIST Preferito
+                        Preferito_ID #REQUIRED
+                        Cliente_ID IDREF #REQUIRED
+                        >
+
+    <!ELEMENT Articolo_ID (#PCDATA)> 
+    

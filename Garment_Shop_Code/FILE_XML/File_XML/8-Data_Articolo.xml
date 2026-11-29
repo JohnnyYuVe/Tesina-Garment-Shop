@@ -3,43 +3,462 @@
 
 
 
-<!-- da riempire || mettere la directory giusta  -->
+<!--FILE xml finito-->
 
 <Lista_Articoli>
-                       <articolo Articolo_ID="...">
-                           <Nome>...</Nome>
-                           <prezzo>...</prezzo>
-                           <categoria>...</categoria>
+                       <articolo Articolo_ID="ART001" Sesso="M">
+                           <Nome>completo</Nome>
+                           <prezzo>750.00</prezzo>
+                           <categoria>completi</categoria>
                            <descrizione>...</descrizione>
-                           <sconto>... </sconto> 
-                           <foto></foto>
+                           <sconto>0</sconto> 
+                           <foto>item-2-0.jpg</foto>
                         </articolo>
 
-                       <articolo Articolo_ID="...">
-                           <Nome>...</Nome>
-                           <prezzo>...</prezzo>
-                           <categoria>...</categoria>
+                        <articolo Articolo_ID="ART002" Sesso="M">
+                           <Nome>completo</Nome>
+                           <prezzo>800.00</prezzo>
+                           <categoria>completi</categoria>
                            <descrizione>...</descrizione>
-                           <sconto>... </sconto> 
-                           <foto></foto>
+                           <sconto>0</sconto> 
+                           <foto>item-3-0.jpg</foto>
                         </articolo>
 
-                       <articolo Articolo_ID="...">
-                           <Nome>...</Nome>
-                           <prezzo>...</prezzo>
-                           <categoria>...</categoria>
+                        <articolo Articolo_ID="ART003" Sesso="M">
+                           <Nome>completo</Nome>
+                           <prezzo>899.00</prezzo>
+                           <categoria>completi</categoria>
                            <descrizione>...</descrizione>
-                           <sconto>... </sconto> 
-                           <foto></foto>
+                           <sconto>0</sconto> 
+                           <foto>item-4-0.jpg</foto>
                         </articolo>
 
 
-                       <articolo Articolo_ID="...">
-                           <Nome>...</Nome>
-                           <prezzo>...</prezzo>
-                           <categoria>...</categoria>
+                        <articolo Articolo_ID="ART004" Sesso="M">
+                           <Nome>completo</Nome>
+                           <prezzo>1200.00</prezzo>
+                           <categoria>completi</categoria>
                            <descrizione>...</descrizione>
-                           <sconto>... </sconto> 
-                           <foto></foto>
+                           <sconto>0</sconto> 
+                           <foto>item-5-0.jpg</foto>
                         </articolo>
+
+                        <articolo Articolo_ID="ART005" Sesso="M">
+                           <Nome>completo</Nome>
+                           <prezzo>749.00</prezzo>
+                           <categoria>completi</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-6-0.jpg</foto>
+                        </articolo>
+
+                        <articolo Articolo_ID="ART006" Sesso="M">
+                           <Nome>completo</Nome>
+                           <prezzo>899.00</prezzo>
+                           <categoria>completi</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-7-0.jpg</foto>
+                        </articolo>
+
+                        <articolo Articolo_ID="ART007" Sesso="M">
+                           <Nome>completo</Nome>
+                           <prezzo>3000.00</prezzo>
+                           <categoria>completi</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-8-0.jpg</foto>
+                        </articolo>
+
+                        <articolo Articolo_ID="ART008" Sesso="M">
+                           <Nome>completo</Nome>
+                           <prezzo>699.00</prezzo>
+                           <categoria>completi</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-9-0.jpg</foto>
+                        </articolo>
+
+                        <articolo Articolo_ID="ART009" Sesso="M">
+                           <Nome>completo</Nome>
+                           <prezzo>450.00</prezzo>
+                           <categoria>completi</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-10-0.jpg</foto>
+                        </articolo>
+
+                        <articolo Articolo_ID="ART010" Sesso="M">
+                           <Nome>completo</Nome>
+                           <prezzo>499.00</prezzo>
+                           <categoria>completi</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-11-0.jpg</foto>
+                        </articolo>
+
+                        <articolo Articolo_ID="ART011" Sesso="M">
+                           <Nome>completo</Nome>
+                           <prezzo>599.00</prezzo>
+                           <categoria>completi</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-12-0.jpg</foto>
+                        </articolo>
+
+                        <articolo Articolo_ID="ART012" Sesso="M">
+                           <Nome>completo</Nome>
+                           <prezzo>589.00</prezzo>
+                           <categoria>completi</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-13-0.jpg</foto>
+                        </articolo>
+
+                        <articolo Articolo_ID="ART013" Sesso="M">
+                           <Nome>completo</Nome>
+                           <prezzo>789.00</prezzo>
+                           <categoria>completi</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-14-0.jpg</foto>
+                        </articolo>
+
+                        <articolo Articolo_ID="ART014" Sesso="M">
+                           <Nome>completo</Nome>
+                           <prezzo>859.00</prezzo>
+                           <categoria>completi</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-15-0.jpg</foto>
+                        </articolo>
+
+                        <articolo Articolo_ID="ART015" Sesso="M">
+                           <Nome>maglione</Nome>
+                           <prezzo>859.00</prezzo>
+                           <categoria>maglioni</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-16-0.jpg</foto>
+                        </articolo>
+
+                        <articolo Articolo_ID="ART016" Sesso="M">
+                           <Nome>maglione</Nome>
+                           <prezzo>859.00</prezzo>
+                           <categoria>maglioni</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-17-0.jpg</foto>
+                        </articolo>
+
+                        <articolo Articolo_ID="ART017" Sesso="M">
+                           <Nome>maglione</Nome>
+                           <prezzo>859.00</prezzo>
+                           <categoria>maglioni</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-18-0.jpg</foto>
+                        </articolo>
+
+                        <articolo Articolo_ID="ART018" Sesso="M">
+                           <Nome>maglione</Nome>
+                           <prezzo>859.00</prezzo>
+                           <categoria>maglioni</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-19-0.jpg</foto>
+                        </articolo>
+
+                        <articolo Articolo_ID="ART019" Sesso="M">
+                           <Nome>maglione</Nome>
+                           <prezzo>859.00</prezzo>
+                           <categoria>maglioni</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-20-0.jpg</foto>
+                        </articolo>
+
+                        <articolo Articolo_ID="ART020" Sesso="M">
+                           <Nome>maglione</Nome>
+                           <prezzo>859.00</prezzo>
+                           <categoria>maglioni</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-21-0.jpg</foto>
+                        </articolo>
+
+                        <articolo Articolo_ID="ART021" Sesso="M">
+                           <Nome>maglione</Nome>
+                           <prezzo>859.00</prezzo>
+                           <categoria>maglioni</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-22-0.jpg</foto>
+                        </articolo>
+
+                        <articolo Articolo_ID="ART022" Sesso="M">
+                           <Nome>maglione</Nome>
+                           <prezzo>859.00</prezzo>
+                           <categoria>maglioni</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-23-0.jpg</foto>
+                        </articolo>
+
+                        <articolo Articolo_ID="ART023" Sesso="M">
+                           <Nome>maglione</Nome>
+                           <prezzo>859.00</prezzo>
+                           <categoria>maglioni</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-24-0.jpg</foto>
+                        </articolo>
+
+                        <articolo Articolo_ID="ART024" Sesso="M">
+                           <Nome>maglione</Nome>
+                           <prezzo>859.00</prezzo>
+                           <categoria>maglioni</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-25-0.jpg</foto>
+                        </articolo>
+
+                        <articolo Articolo_ID="ART025" Sesso="M">
+                           <Nome>maglione</Nome>
+                           <prezzo>859.00</prezzo>
+                           <categoria>maglioni</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-26-0.jpg</foto>
+                        </articolo>
+
+                        <articolo Articolo_ID="ART026" Sesso="M">
+                           <Nome>maglione</Nome>
+                           <prezzo>859.00</prezzo>
+                           <categoria>maglioni</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-27-0.jpg</foto>
+                        </articolo>
+
+                        <articolo Articolo_ID="ART027" Sesso="M">
+                           <Nome>maglione</Nome>
+                           <prezzo>859.00</prezzo>
+                           <categoria>maglioni</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-28-0.jpg</foto>
+                        </articolo>
+
+                        <articolo Articolo_ID="ART028" Sesso="M">
+                           <Nome>maglione</Nome>
+                           <prezzo>859.00</prezzo>
+                           <categoria>maglioni</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-29-0.jpg</foto>
+                        </articolo>
+
+                        <articolo Articolo_ID="ART029" Sesso="M">
+                           <Nome>maglione</Nome>
+                           <prezzo>859.00</prezzo>
+                           <categoria>maglioni</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-30-0.jpg</foto>
+                        </articolo>
+
+                        <articolo Articolo_ID="ART030" Sesso="M">
+                           <Nome>maglione</Nome>
+                           <prezzo>859.00</prezzo>
+                           <categoria>maglioni</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-31-0.jpg</foto>
+                        </articolo>
+
+                        <articolo Articolo_ID="ART031" Sesso="M">
+                           <Nome>maglione</Nome>
+                           <prezzo>859.00</prezzo>
+                           <categoria>maglioni</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-32-0.jpg</foto>
+                        </articolo>
+
+                        <articolo Articolo_ID="ART032" Sesso="F">
+                           <Nome>completo</Nome>
+                           <prezzo>859.00</prezzo>
+                           <categoria>completi</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-33-0.jpg</foto>
+                        </articolo>
+
+                         <articolo Articolo_ID="ART033" Sesso="F">
+                           <Nome>completo</Nome>
+                           <prezzo>859.00</prezzo>
+                           <categoria>completi</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-34-0.jpg</foto>
+                        </articolo>
+
+                         <articolo Articolo_ID="ART034" Sesso="F">
+                           <Nome>completo</Nome>
+                           <prezzo>859.00</prezzo>
+                           <categoria>completi</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-35-0.jpg</foto>
+                        </articolo>
+
+                         <articolo Articolo_ID="ART035" Sesso="F">
+                           <Nome>completo</Nome>
+                           <prezzo>859.00</prezzo>
+                           <categoria>completi</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-36-0.jpg</foto>
+                        </articolo>
+
+                         <articolo Articolo_ID="ART036" Sesso="F">
+                           <Nome>completo</Nome>
+                           <prezzo>859.00</prezzo>
+                           <categoria>completi</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-37-0.jpg</foto>
+                        </articolo>
+
+                         <articolo Articolo_ID="ART037" Sesso="F">
+                           <Nome>completo</Nome>
+                           <prezzo>859.00</prezzo>
+                           <categoria>completi</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-38-0.jpg</foto>
+                        </articolo>
+
+                         <articolo Articolo_ID="ART038" Sesso="F">
+                           <Nome>completo</Nome>
+                           <prezzo>859.00</prezzo>
+                           <categoria>completi</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-39-0.jpg</foto>
+                        </articolo>
+
+                         <articolo Articolo_ID="ART039" Sesso="F">
+                           <Nome>completo</Nome>
+                           <prezzo>859.00</prezzo>
+                           <categoria>completi</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-40-0.jpg</foto>
+                        </articolo>
+
+                         <articolo Articolo_ID="ART040" Sesso="F">
+                           <Nome>completo</Nome>
+                           <prezzo>859.00</prezzo>
+                           <categoria>completi</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-41-0.jpg</foto>
+                        </articolo>
+
+                         <articolo Articolo_ID="ART041" Sesso="F">
+                           <Nome>completo</Nome>
+                           <prezzo>859.00</prezzo>
+                           <categoria>completi</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-42-0.jpg</foto>
+                        </articolo>
+
+                         <articolo Articolo_ID="ART042" Sesso="F">
+                           <Nome>completo</Nome>
+                           <prezzo>859.00</prezzo>
+                           <categoria>completi</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-43-0.jpg</foto>
+                        </articolo>
+
+                        <articolo Articolo_ID="ART043" Sesso="F">
+                           <Nome>completo</Nome>
+                           <prezzo>859.00</prezzo>
+                           <categoria>completi</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-44-0.jpg</foto>
+                        </articolo>
+
+                        <articolo Articolo_ID="ART044" Sesso="F">
+                           <Nome>completo</Nome>
+                           <prezzo>859.00</prezzo>
+                           <categoria>completi</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-45-0.jpg</foto>
+                        </articolo>
+
+                        <articolo Articolo_ID="ART045" Sesso="F">
+                           <Nome>abito</Nome>
+                           <prezzo>859.00</prezzo>
+                           <categoria>abiti</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-46-0.jpg</foto>
+                        </articolo>
+
+                        <articolo Articolo_ID="ART046" Sesso="F">
+                           <Nome>abito</Nome>
+                           <prezzo>859.00</prezzo>
+                           <categoria>abiti</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-47-0.jpg</foto>
+                        </articolo>
+
+                        <articolo Articolo_ID="ART047" Sesso="F">
+                           <Nome>abito</Nome>
+                           <prezzo>859.00</prezzo>
+                           <categoria>abiti</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-48-0.jpg</foto>
+                        </articolo>
+
+                        <articolo Articolo_ID="ART048" Sesso="F">
+                           <Nome>abito</Nome>
+                           <prezzo>859.00</prezzo>
+                           <categoria>abiti</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-49-0.jpg</foto>
+                        </articolo>
+
+                        <articolo Articolo_ID="ART049" Sesso="F">
+                           <Nome>abito</Nome>
+                           <prezzo>859.00</prezzo>
+                           <categoria>abiti</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-50-0.jpg</foto>
+                        </articolo>
+
+                        <articolo Articolo_ID="ART050" Sesso="F">
+                           <Nome>abito</Nome>
+                           <prezzo>859.00</prezzo>
+                           <categoria>abiti</categoria>
+                           <descrizione>...</descrizione>
+                           <sconto>0</sconto> 
+                           <foto>item-51-0.jpg</foto>
+                        </articolo>
+
+
+
+
+
 </Lista_Articoli>

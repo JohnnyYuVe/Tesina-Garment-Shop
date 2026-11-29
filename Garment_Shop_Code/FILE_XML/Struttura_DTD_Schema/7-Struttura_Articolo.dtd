@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
+<!--FILE DTD finito-->
 <!ELEMENT Lista_Articoli (Articolo*)>
 <!ELEMENT Articolo (Nome, Prezzo, Categoria, Foto, Sconto, Descrizione)> 
 
 <!ATTLIST Articolo Articolo_ID CDATA #REQUIRED>
-
+<!ATTLIST Articolo Sesso CDATA #REQUIRED>
     <!ELEMENT Nome (#PCDATA)> 
 <!ELEMENT Prezzo (#PCDATA)> 
 <!ELEMENT Categoria (#PCDATA)> 

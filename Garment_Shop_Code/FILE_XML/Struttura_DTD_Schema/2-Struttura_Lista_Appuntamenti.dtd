@@ -1,5 +1,5 @@
 <?xml versione="1.0" encoding="UTF-08"?>
-
+<!--FILE DTD finito-->
 <!ELEMENT Lista_Apputamenti(Data*)>
     <!ELEMENT  Data(GG,MM,AAAA)> 
     <!ATTLIST Data

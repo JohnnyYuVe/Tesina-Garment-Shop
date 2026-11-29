@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE Lista_Carrelli SYSTEM "http://localhost/php_program/GarmentShop/Garment_Shop_Code/FILE_XML/Struttura_DTD_Schema/8-Struttura_Preferiti.dtd">
+<!--FILE xml finito-->
+<!-- da riempire  -->
+<Lista_Preferiti>
+  <Preferito Preferito_ID="CART001" Cliente_ID="USER1">
+    <Articolo_ID>ART040</Articolo_ID>
+  </Preferito>
+  <Preferito Preferito_ID="CART002" Cliente_ID="USER2">
+    <Articolo_ID>ART0015</Articolo_ID>
+    <Articolo_ID>ART0014</Articolo_ID>
+    <Articolo_ID>ART0010</Articolo_ID>
+    <Articolo_ID>ART0011</Articolo_ID>
+    <Articolo_ID>ART0012</Articolo_ID>
+    <Articolo_ID>ART0013</Articolo_ID>
+  </Preferito>
+  <Preferito Preferito_ID="CART003" Cliente_ID="USER3">
+    <Articolo_ID> </Articolo_ID>
+    <Articolo_ID> </Articolo_ID>
+    <Articolo_ID> </Articolo_ID>
+    <Articolo_ID> </Articolo_ID>
+  </Preferito>
+  <Preferito Preferito_ID="CART004" Cliente_ID="USER4">
+    <Articolo_ID> </Articolo_ID>
+    <Articolo_ID> </Articolo_ID>
+    <Articolo_ID> </Articolo_ID>
+  </Preferito>
+</Lista_Preferiti>

@@ -1,48 +1,1740 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE RECORD_ARTICOLO SYSTEM "http://localhost/php_program/GameOfHistory/XML%20_FILE/DTD_SCHEMA/ARTICOLO_STRUTTURA.dtd">
+<!DOCTYPE Lista_Appuntamenti SYSTEM "http://localhost/php_program/GameOfHistory/XML%20_FILE/DTD_SCHEMA/2-Struttura_Lista_Appuntamenti.dtd">
 
-
-
-<!-- da riempire || mettere la directory giusta  -->
-
+<!--FILE xml finito-->
 <Lista_Appuntamenti>
-  
- <Data Data_ID="">
-   <GG>...</GG>
-   <MM>...</MM>
-   <AAAA>...</AAAA>
-  </Data>
-  
- <Data Data_ID="">
-   <GG>...</GG>
-   <MM>...</MM>
-   <AAAA>...</AAAA>
-  </Data>
-  
- <Data Data_ID="">
-   <GG>...</GG>
-   <MM>...</MM>
-   <AAAA>...</AAAA>
-  </Data>
-  
- <Data Data_ID="">
-   <GG>...</GG>
-   <MM>...</MM>
-   <AAAA>...</AAAA>
-  </Data>
-  
- <Data Data_ID="">
-   <GG>...</GG>
-   <MM>...</MM>
-   <AAAA>...</AAAA>
+  <Data Data_ID="DT001">
+    <GG>24</GG>
+    <MM>11</MM>
+    <AAAA>2026</AAAA>
   </Data>
 
- <Data Data_ID="">
-   <GG>...</GG>
-   <MM>...</MM>
-   <AAAA>...</AAAA>
+  <Data Data_ID="DT002">
+    <GG>25</GG>
+    <MM>11</MM>
+    <AAAA>2026</AAAA>
   </Data>
 
+  <Data Data_ID="DT003">
+    <GG>26</GG>
+    <MM>11</MM>
+    <AAAA>2026</AAAA>
+  </Data>
 
+  <Data Data_ID="DT004">
+    <GG>27</GG>
+    <MM>11</MM>
+    <AAAA>2026</AAAA>
+  </Data>
+
+  <Data Data_ID="DT005">
+    <GG>30</GG>
+    <MM>11</MM>
+    <AAAA>2026</AAAA>
+  </Data>
+
+  <Data Data_ID="DT006">
+    <GG>1</GG>
+    <MM>12</MM>
+    <AAAA>2026</AAAA>
+  </Data>
+
+  <Data Data_ID="DT007">
+    <GG>2</GG>
+    <MM>12</MM>
+    <AAAA>2026</AAAA>
+  </Data>
+
+  <Data Data_ID="DT008">
+    <GG>3</GG>
+    <MM>12</MM>
+    <AAAA>2026</AAAA>
+  </Data>
+
+  <Data Data_ID="DT009">
+    <GG>4</GG>
+    <MM>12</MM>
+    <AAAA>2026</AAAA>
+  </Data>
+
+  <Data Data_ID="DT010">
+    <GG>7</GG>
+    <MM>12</MM>
+    <AAAA>2026</AAAA>
+  </Data>
+
+  <Data Data_ID="DT011">
+    <GG>8</GG>
+    <MM>12</MM>
+    <AAAA>2026</AAAA>
+  </Data>
+
+  <Data Data_ID="DT012">
+    <GG>9</GG>
+    <MM>12</MM>
+    <AAAA>2026</AAAA>
+  </Data>
+
+  <Data Data_ID="DT013">
+    <GG>10</GG>
+    <MM>12</MM>
+    <AAAA>2026</AAAA>
+  </Data>
+
+  <Data Data_ID="DT014">
+    <GG>11</GG>
+    <MM>12</MM>
+    <AAAA>2026</AAAA>
+  </Data>
+
+  <Data Data_ID="DT015">
+    <GG>14</GG>
+    <MM>12</MM>
+    <AAAA>2026</AAAA>
+  </Data>
+
+  <Data Data_ID="DT016">
+    <GG>15</GG>
+    <MM>12</MM>
+    <AAAA>2026</AAAA>
+  </Data>
+
+  <Data Data_ID="DT017">
+    <GG>16</GG>
+    <MM>12</MM>
+    <AAAA>2026</AAAA>
+  </Data>
+
+  <Data Data_ID="DT018">
+    <GG>17</GG>
+    <MM>12</MM>
+    <AAAA>2026</AAAA>
+  </Data>
+
+  <Data Data_ID="DT019">
+    <GG>18</GG>
+    <MM>12</MM>
+    <AAAA>2026</AAAA>
+  </Data>
+
+  <Data Data_ID="DT020">
+    <GG>21</GG>
+    <MM>12</MM>
+    <AAAA>2026</AAAA>
+  </Data>
+
+  <Data Data_ID="DT021">
+    <GG>22</GG>
+    <MM>12</MM>
+    <AAAA>2026</AAAA>
+  </Data>
+
+  <Data Data_ID="DT022">
+    <GG>23</GG>
+    <MM>12</MM>
+    <AAAA>2026</AAAA>
+  </Data>
+
+  <Data Data_ID="DT023">
+    <GG>24</GG>
+    <MM>12</MM>
+    <AAAA>2026</AAAA>
+  </Data>
+
+  <Data Data_ID="DT024">
+    <GG>25</GG>
+    <MM>12</MM>
+    <AAAA>2026</AAAA>
+  </Data>
+
+  <Data Data_ID="DT025">
+    <GG>28</GG>
+    <MM>12</MM>
+    <AAAA>2026</AAAA>
+  </Data>
+
+  <Data Data_ID="DT026">
+    <GG>29</GG>
+    <MM>12</MM>
+    <AAAA>2026</AAAA>
+  </Data>
+
+  <Data Data_ID="DT027">
+    <GG>30</GG>
+    <MM>12</MM>
+    <AAAA>2026</AAAA>
+  </Data>
+
+  <Data Data_ID="DT028">
+    <GG>31</GG>
+    <MM>12</MM>
+    <AAAA>2026</AAAA>
+  </Data>
+
+  <Data Data_ID="DT029">
+    <GG>1</GG>
+    <MM>1</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT030">
+    <GG>4</GG>
+    <MM>1</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT031">
+    <GG>5</GG>
+    <MM>1</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT032">
+    <GG>6</GG>
+    <MM>1</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT033">
+    <GG>7</GG>
+    <MM>1</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT034">
+    <GG>8</GG>
+    <MM>1</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT035">
+    <GG>11</GG>
+    <MM>1</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT036">
+    <GG>12</GG>
+    <MM>1</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT037">
+    <GG>13</GG>
+    <MM>1</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT038">
+    <GG>14</GG>
+    <MM>1</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT039">
+    <GG>15</GG>
+    <MM>1</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT040">
+    <GG>18</GG>
+    <MM>1</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT041">
+    <GG>19</GG>
+    <MM>1</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT042">
+    <GG>20</GG>
+    <MM>1</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT043">
+    <GG>21</GG>
+    <MM>1</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT044">
+    <GG>22</GG>
+    <MM>1</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT045">
+    <GG>25</GG>
+    <MM>1</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT046">
+    <GG>26</GG>
+    <MM>1</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT047">
+    <GG>27</GG>
+    <MM>1</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT048">
+    <GG>28</GG>
+    <MM>1</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT049">
+    <GG>29</GG>
+    <MM>1</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT050">
+    <GG>1</GG>
+    <MM>2</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT051">
+    <GG>2</GG>
+    <MM>2</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT052">
+    <GG>3</GG>
+    <MM>2</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT053">
+    <GG>4</GG>
+    <MM>2</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT054">
+    <GG>5</GG>
+    <MM>2</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT055">
+    <GG>8</GG>
+    <MM>2</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT056">
+    <GG>9</GG>
+    <MM>2</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT057">
+    <GG>10</GG>
+    <MM>2</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT058">
+    <GG>11</GG>
+    <MM>2</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT059">
+    <GG>12</GG>
+    <MM>2</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT060">
+    <GG>15</GG>
+    <MM>2</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT061">
+    <GG>16</GG>
+    <MM>2</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT062">
+    <GG>17</GG>
+    <MM>2</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT063">
+    <GG>18</GG>
+    <MM>2</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT064">
+    <GG>19</GG>
+    <MM>2</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT065">
+    <GG>22</GG>
+    <MM>2</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT066">
+    <GG>23</GG>
+    <MM>2</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT067">
+    <GG>24</GG>
+    <MM>2</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT068">
+    <GG>25</GG>
+    <MM>2</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT069">
+    <GG>26</GG>
+    <MM>2</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT070">
+    <GG>1</GG>
+    <MM>3</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT071">
+    <GG>2</GG>
+    <MM>3</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT072">
+    <GG>3</GG>
+    <MM>3</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT073">
+    <GG>4</GG>
+    <MM>3</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT074">
+    <GG>5</GG>
+    <MM>3</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT075">
+    <GG>8</GG>
+    <MM>3</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT076">
+    <GG>9</GG>
+    <MM>3</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT077">
+    <GG>10</GG>
+    <MM>3</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT078">
+    <GG>11</GG>
+    <MM>3</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT079">
+    <GG>12</GG>
+    <MM>3</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT080">
+    <GG>15</GG>
+    <MM>3</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT081">
+    <GG>16</GG>
+    <MM>3</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT082">
+    <GG>17</GG>
+    <MM>3</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT083">
+    <GG>18</GG>
+    <MM>3</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT084">
+    <GG>19</GG>
+    <MM>3</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT085">
+    <GG>22</GG>
+    <MM>3</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT086">
+    <GG>23</GG>
+    <MM>3</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT087">
+    <GG>24</GG>
+    <MM>3</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT088">
+    <GG>25</GG>
+    <MM>3</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT089">
+    <GG>26</GG>
+    <MM>3</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT090">
+    <GG>29</GG>
+    <MM>3</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT091">
+    <GG>30</GG>
+    <MM>3</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT092">
+    <GG>31</GG>
+    <MM>3</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT093">
+    <GG>1</GG>
+    <MM>4</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT094">
+    <GG>2</GG>
+    <MM>4</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT095">
+    <GG>5</GG>
+    <MM>4</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT096">
+    <GG>6</GG>
+    <MM>4</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT097">
+    <GG>7</GG>
+    <MM>4</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT098">
+    <GG>8</GG>
+    <MM>4</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT099">
+    <GG>9</GG>
+    <MM>4</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT100">
+    <GG>12</GG>
+    <MM>4</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT101">
+    <GG>13</GG>
+    <MM>4</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT102">
+    <GG>14</GG>
+    <MM>4</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT103">
+    <GG>15</GG>
+    <MM>4</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT104">
+    <GG>16</GG>
+    <MM>4</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT105">
+    <GG>19</GG>
+    <MM>4</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT106">
+    <GG>20</GG>
+    <MM>4</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT107">
+    <GG>21</GG>
+    <MM>4</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT108">
+    <GG>22</GG>
+    <MM>4</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT109">
+    <GG>23</GG>
+    <MM>4</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT110">
+    <GG>26</GG>
+    <MM>4</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT111">
+    <GG>27</GG>
+    <MM>4</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT112">
+    <GG>28</GG>
+    <MM>4</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT113">
+    <GG>29</GG>
+    <MM>4</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT114">
+    <GG>30</GG>
+    <MM>4</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT115">
+    <GG>3</GG>
+    <MM>5</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT116">
+    <GG>4</GG>
+    <MM>5</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT117">
+    <GG>5</GG>
+    <MM>5</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT118">
+    <GG>6</GG>
+    <MM>5</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT119">
+    <GG>7</GG>
+    <MM>5</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT120">
+    <GG>10</GG>
+    <MM>5</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT121">
+    <GG>11</GG>
+    <MM>5</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT122">
+    <GG>12</GG>
+    <MM>5</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT123">
+    <GG>13</GG>
+    <MM>5</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT124">
+    <GG>14</GG>
+    <MM>5</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT125">
+    <GG>17</GG>
+    <MM>5</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT126">
+    <GG>18</GG>
+    <MM>5</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT127">
+    <GG>19</GG>
+    <MM>5</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT128">
+    <GG>20</GG>
+    <MM>5</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT129">
+    <GG>21</GG>
+    <MM>5</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT130">
+    <GG>24</GG>
+    <MM>5</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT131">
+    <GG>25</GG>
+    <MM>5</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT132">
+    <GG>26</GG>
+    <MM>5</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT133">
+    <GG>27</GG>
+    <MM>5</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT134">
+    <GG>28</GG>
+    <MM>5</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT135">
+    <GG>31</GG>
+    <MM>5</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT136">
+    <GG>1</GG>
+    <MM>6</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT137">
+    <GG>2</GG>
+    <MM>6</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT138">
+    <GG>3</GG>
+    <MM>6</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT139">
+    <GG>4</GG>
+    <MM>6</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT140">
+    <GG>7</GG>
+    <MM>6</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT141">
+    <GG>8</GG>
+    <MM>6</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT142">
+    <GG>9</GG>
+    <MM>6</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT143">
+    <GG>10</GG>
+    <MM>6</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT144">
+    <GG>11</GG>
+    <MM>6</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT145">
+    <GG>14</GG>
+    <MM>6</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT146">
+    <GG>15</GG>
+    <MM>6</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT147">
+    <GG>16</GG>
+    <MM>6</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT148">
+    <GG>17</GG>
+    <MM>6</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT149">
+    <GG>18</GG>
+    <MM>6</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT150">
+    <GG>21</GG>
+    <MM>6</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT151">
+    <GG>22</GG>
+    <MM>6</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT152">
+    <GG>23</GG>
+    <MM>6</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT153">
+    <GG>24</GG>
+    <MM>6</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT154">
+    <GG>25</GG>
+    <MM>6</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT155">
+    <GG>28</GG>
+    <MM>6</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT156">
+    <GG>29</GG>
+    <MM>6</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT157">
+    <GG>30</GG>
+    <MM>6</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT158">
+    <GG>1</GG>
+    <MM>7</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT159">
+    <GG>2</GG>
+    <MM>7</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT160">
+    <GG>5</GG>
+    <MM>7</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT161">
+    <GG>6</GG>
+    <MM>7</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT162">
+    <GG>7</GG>
+    <MM>7</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT163">
+    <GG>8</GG>
+    <MM>7</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT164">
+    <GG>9</GG>
+    <MM>7</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT165">
+    <GG>12</GG>
+    <MM>7</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT166">
+    <GG>13</GG>
+    <MM>7</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT167">
+    <GG>14</GG>
+    <MM>7</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT168">
+    <GG>15</GG>
+    <MM>7</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT169">
+    <GG>16</GG>
+    <MM>7</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT170">
+    <GG>19</GG>
+    <MM>7</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT171">
+    <GG>20</GG>
+    <MM>7</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT172">
+    <GG>21</GG>
+    <MM>7</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT173">
+    <GG>22</GG>
+    <MM>7</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT174">
+    <GG>23</GG>
+    <MM>7</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT175">
+    <GG>26</GG>
+    <MM>7</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT176">
+    <GG>27</GG>
+    <MM>7</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT177">
+    <GG>28</GG>
+    <MM>7</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT178">
+    <GG>29</GG>
+    <MM>7</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT179">
+    <GG>30</GG>
+    <MM>7</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT180">
+    <GG>2</GG>
+    <MM>8</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT181">
+    <GG>3</GG>
+    <MM>8</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT182">
+    <GG>4</GG>
+    <MM>8</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT183">
+    <GG>5</GG>
+    <MM>8</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT184">
+    <GG>6</GG>
+    <MM>8</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT185">
+    <GG>9</GG>
+    <MM>8</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT186">
+    <GG>10</GG>
+    <MM>8</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT187">
+    <GG>11</GG>
+    <MM>8</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT188">
+    <GG>12</GG>
+    <MM>8</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT189">
+    <GG>13</GG>
+    <MM>8</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT190">
+    <GG>16</GG>
+    <MM>8</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT191">
+    <GG>17</GG>
+    <MM>8</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT192">
+    <GG>18</GG>
+    <MM>8</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT193">
+    <GG>19</GG>
+    <MM>8</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT194">
+    <GG>20</GG>
+    <MM>8</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT195">
+    <GG>23</GG>
+    <MM>8</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT196">
+    <GG>24</GG>
+    <MM>8</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT197">
+    <GG>25</GG>
+    <MM>8</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT198">
+    <GG>26</GG>
+    <MM>8</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT199">
+    <GG>27</GG>
+    <MM>8</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT200">
+    <GG>30</GG>
+    <MM>8</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT201">
+    <GG>31</GG>
+    <MM>8</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT202">
+    <GG>1</GG>
+    <MM>9</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT203">
+    <GG>2</GG>
+    <MM>9</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT204">
+    <GG>3</GG>
+    <MM>9</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT205">
+    <GG>6</GG>
+    <MM>9</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT206">
+    <GG>7</GG>
+    <MM>9</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT207">
+    <GG>8</GG>
+    <MM>9</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT208">
+    <GG>9</GG>
+    <MM>9</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT209">
+    <GG>10</GG>
+    <MM>9</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT210">
+    <GG>13</GG>
+    <MM>9</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT211">
+    <GG>14</GG>
+    <MM>9</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT212">
+    <GG>15</GG>
+    <MM>9</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT213">
+    <GG>16</GG>
+    <MM>9</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT214">
+    <GG>17</GG>
+    <MM>9</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT215">
+    <GG>20</GG>
+    <MM>9</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT216">
+    <GG>21</GG>
+    <MM>9</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT217">
+    <GG>22</GG>
+    <MM>9</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT218">
+    <GG>23</GG>
+    <MM>9</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT219">
+    <GG>24</GG>
+    <MM>9</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT220">
+    <GG>27</GG>
+    <MM>9</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT221">
+    <GG>28</GG>
+    <MM>9</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT222">
+    <GG>29</GG>
+    <MM>9</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT223">
+    <GG>30</GG>
+    <MM>9</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT224">
+    <GG>1</GG>
+    <MM>10</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT225">
+    <GG>4</GG>
+    <MM>10</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT226">
+    <GG>5</GG>
+    <MM>10</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT227">
+    <GG>6</GG>
+    <MM>10</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT228">
+    <GG>7</GG>
+    <MM>10</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT229">
+    <GG>8</GG>
+    <MM>10</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT230">
+    <GG>11</GG>
+    <MM>10</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT231">
+    <GG>12</GG>
+    <MM>10</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT232">
+    <GG>13</GG>
+    <MM>10</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT233">
+    <GG>14</GG>
+    <MM>10</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT234">
+    <GG>15</GG>
+    <MM>10</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT235">
+    <GG>18</GG>
+    <MM>10</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT236">
+    <GG>19</GG>
+    <MM>10</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT237">
+    <GG>20</GG>
+    <MM>10</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT238">
+    <GG>21</GG>
+    <MM>10</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT239">
+    <GG>22</GG>
+    <MM>10</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT240">
+    <GG>25</GG>
+    <MM>10</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT241">
+    <GG>26</GG>
+    <MM>10</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT242">
+    <GG>27</GG>
+    <MM>10</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT243">
+    <GG>28</GG>
+    <MM>10</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT244">
+    <GG>29</GG>
+    <MM>10</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT245">
+    <GG>1</GG>
+    <MM>11</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT246">
+    <GG>2</GG>
+    <MM>11</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT247">
+    <GG>3</GG>
+    <MM>11</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT248">
+    <GG>4</GG>
+    <MM>11</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT249">
+    <GG>5</GG>
+    <MM>11</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT250">
+    <GG>8</GG>
+    <MM>11</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT251">
+    <GG>9</GG>
+    <MM>11</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT252">
+    <GG>10</GG>
+    <MM>11</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT253">
+    <GG>11</GG>
+    <MM>11</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT254">
+    <GG>12</GG>
+    <MM>11</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT255">
+    <GG>15</GG>
+    <MM>11</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT256">
+    <GG>16</GG>
+    <MM>11</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT257">
+    <GG>17</GG>
+    <MM>11</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT258">
+    <GG>18</GG>
+    <MM>11</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT259">
+    <GG>19</GG>
+    <MM>11</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT260">
+    <GG>22</GG>
+    <MM>11</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT261">
+    <GG>23</GG>
+    <MM>11</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT262">
+    <GG>24</GG>
+    <MM>11</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT263">
+    <GG>25</GG>
+    <MM>11</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT264">
+    <GG>26</GG>
+    <MM>11</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT265">
+    <GG>29</GG>
+    <MM>11</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT266">
+    <GG>30</GG>
+    <MM>11</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT267">
+    <GG>1</GG>
+    <MM>12</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT268">
+    <GG>2</GG>
+    <MM>12</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT269">
+    <GG>3</GG>
+    <MM>12</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT270">
+    <GG>6</GG>
+    <MM>12</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT271">
+    <GG>7</GG>
+    <MM>12</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT272">
+    <GG>8</GG>
+    <MM>12</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT273">
+    <GG>9</GG>
+    <MM>12</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT274">
+    <GG>10</GG>
+    <MM>12</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT275">
+    <GG>13</GG>
+    <MM>12</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT276">
+    <GG>14</GG>
+    <MM>12</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT277">
+    <GG>15</GG>
+    <MM>12</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT278">
+    <GG>16</GG>
+    <MM>12</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT279">
+    <GG>17</GG>
+    <MM>12</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT280">
+    <GG>20</GG>
+    <MM>12</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT281">
+    <GG>21</GG>
+    <MM>12</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT282">
+    <GG>22</GG>
+    <MM>12</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT283">
+    <GG>23</GG>
+    <MM>12</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT284">
+    <GG>24</GG>
+    <MM>12</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT285">
+    <GG>27</GG>
+    <MM>12</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT286">
+    <GG>28</GG>
+    <MM>12</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT287">
+    <GG>29</GG>
+    <MM>12</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT288">
+    <GG>30</GG>
+    <MM>12</MM>
+    <AAAA>2027</AAAA>
+  </Data>
+
+  <Data Data_ID="DT289">
+    <GG>31</GG>
+    <MM>12</MM>
+    <AAAA>2027</AAAA>
+  </Data>
 
 </Lista_Appuntamenti>

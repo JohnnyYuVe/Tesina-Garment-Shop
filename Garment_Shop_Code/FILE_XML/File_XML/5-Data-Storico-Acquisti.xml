@@ -1,43 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE RECORD_ARTICOLO SYSTEM "http://localhost/php_program/GameOfHistory/XML%20_FILE/DTD_SCHEMA/ARTICOLO_STRUTTURA.dtd">
-
-
-
-<!-- da riempire || mettere la directory giusta  -->
-
-<Storico_Acquistii>
-  <Acquisto Acquisto_ID="..." 
-Cliente_ID="...">
-   <Articolo_ID>...</Articolo_ID>
-   <Articolo_ID>...</Articolo_ID>
-   <Articolo_ID>...</Articolo_ID>
+<!DOCTYPE Storico_Acquistii SYSTEM "http://localhost/php_program/GarmentShop/Garment_Shop_Code/FILE_XML/Struttura_DTD_Schema/5-Struttura-Storico-acquisti.dtd">
+<!--FILE xml finito si riempirà automaticamente con l'utilizzo dei clienti-->
+<!--  stato_ordine="completato" or stato_ordine="Incompleto"  -->
+<Storico_Acquisti>
+  <Acquisto Acquisto_ID="ACQ001" Cliente_ID="USER1" Data_Acquisto="10-16-2025" Stato_pagamento="pagato" stato_ordine="completato">
+   <Articolo_ID>ART001</Articolo_ID>
+   <Articolo_ID>ART002</Articolo_ID>
+   <Articolo_ID>ART003</Articolo_ID>
  </Acquisto>
  
-  <Acquisto Acquisto_ID="..." 
-Cliente_ID="...">
-   <Articolo_ID>...</Articolo_ID>
-   <Articolo_ID>...</Articolo_ID>
-   <Articolo_ID>...</Articolo_ID>
+  <Acquisto Acquisto_ID="ACQ002" Cliente_ID="USER1" Data_Acquisto="10-16-2025" Stato_pagamento="pagato" stato_ordine="completato">
+   <Articolo_ID>ART001</Articolo_ID>
+   <Articolo_ID>ART022</Articolo_ID>
+   <Articolo_ID>ART024</Articolo_ID>
  </Acquisto>
 
-  <Acquisto Acquisto_ID="..."  Cliente_ID="...">
-   <Articolo_ID>...</Articolo_ID>
-   <Articolo_ID>... </Articolo_ID>
-   <Articolo_ID>... </Articolo_ID>
+  <Acquisto Acquisto_ID="ACQ003" Cliente_ID="USER2" Data_Acquisto="10-16-2025" Stato_pagamento="pagato" stato_ordine="Incompleto">
+   <Articolo_ID>ART036</Articolo_ID>
+   <Articolo_ID>ART046 </Articolo_ID>
+   <Articolo_ID>ART016</Articolo_ID>
  </Acquisto>
 
-  <Acquisto Acquisto_ID="..." 
-Cliente_ID="...">
-   <Articolo_ID>...</Articolo_ID>
-   <Articolo_ID>... </Articolo_ID>
-   <Articolo_ID>... </Articolo_ID>
+  <Acquisto Acquisto_ID="ACQ004" Cliente_ID="USER2" Data_Acquisto="10-16-2025" Stato_pagamento="pagato" stato_ordine="Incompleto">
+   <Articolo_ID>ART023</Articolo_ID>
+   <Articolo_ID>ART039 </Articolo_ID>
+   <Articolo_ID>ART043 </Articolo_ID>
  </Acquisto>
 
-  <Acquisto Acquisto_ID="..." 
-Cliente_ID="...">
-   <Articolo_ID>...</Articolo_ID>
-   <Articolo_ID>... </Articolo_ID>
-   <Articolo_ID>... </Articolo_ID>
+  <Acquisto Acquisto_ID="ACQ005" Cliente_ID="USER3" Data_Acquisto="10-16-2025" Stato_pagamento="pagato" stato_ordine="completato">
+   <Articolo_ID>ART045</Articolo_ID>
+   <Articolo_ID>ART011 </Articolo_ID>
+   <Articolo_ID>ART012 </Articolo_ID>
+ </Acquisto>
+
+   <Acquisto Acquisto_ID="ACQ006" Cliente_ID="USER1" Data_Acquisto="10-16-2025" Stato_pagamento="pagato" stato_ordine="Incompleto">
+   <Articolo_ID>ART001</Articolo_ID>
+   <Articolo_ID>ART022</Articolo_ID>
+   <Articolo_ID>ART024</Articolo_ID>
+ </Acquisto>
+
+   <Acquisto Acquisto_ID="ACQ007" Cliente_ID="USER1" Data_Acquisto="10-16-2025" Stato_pagamento="pagato" stato_ordine="completato">
+   <Articolo_ID>ART001</Articolo_ID>
+   <Articolo_ID>ART022</Articolo_ID>
+   <Articolo_ID>ART024</Articolo_ID>
+ </Acquisto>
+
+   <Acquisto Acquisto_ID="ACQ008" Cliente_ID="USER1" Data_Acquisto="10-16-2025" Stato_pagamento="pagato" stato_ordine="completato">
+   <Articolo_ID>ART001</Articolo_ID>
+   <Articolo_ID>ART022</Articolo_ID>
+   <Articolo_ID>ART024</Articolo_ID>
  </Acquisto>
 
 </Storico_Acquisti>

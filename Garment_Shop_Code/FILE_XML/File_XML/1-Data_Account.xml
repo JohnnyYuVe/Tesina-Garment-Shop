@@ -4,7 +4,7 @@
 <!-- da popolare -->
 <Account>
 
-    <Utente Account_ID="1">
+    <Utente Account_ID="USER1">
   
         <Credenziali>
             <Nome>John Veneth</Nome>
@@ -40,7 +40,7 @@
 
 
 
-<Utente Account_ID="2">
+<Utente Account_ID="USER2">
   
    <Credenziali>
      <Nome>ven</Nome>
